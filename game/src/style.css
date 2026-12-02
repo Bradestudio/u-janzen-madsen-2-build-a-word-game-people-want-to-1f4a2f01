@@ -1,0 +1,67 @@
+/* Rhyme Rush: warm paper, ink and one loud accent. Big words, big feedback,
+   nothing the player has to hunt for. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: #f7ead1;
+  color: #26221a;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+#app { width: min(880px, 94vw); padding: 28px 8px 40px; }
+.screen { text-align: center; }
+.kicker { letter-spacing: .22em; font-size: 13px; color: #8a6d1f; margin: 6px 0; font-weight: bold; }
+h1 { font-size: 76px; margin: 4px 0 8px; color: #b3261e; letter-spacing: .04em; line-height: 1; }
+h2 { font-size: 34px; margin: 10px 0; }
+.tagline { font-size: 19px; line-height: 1.5; max-width: 640px; margin: 0 auto 18px; }
+.rules {
+  text-align: left; background: #fffdf6; border: 3px solid #26221a; border-radius: 14px;
+  padding: 10px 26px 16px; margin: 0 auto 20px; max-width: 640px;
+  box-shadow: 6px 6px 0 #26221a;
+}
+.rules h2 { font-size: 20px; margin: 12px 0 6px; }
+.rules ol { margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.65; }
+.rules p { font-size: 16px; line-height: 1.6; margin: 6px 0 0; }
+button {
+  font-family: inherit; cursor: pointer; border: 3px solid #26221a; border-radius: 12px;
+  background: #fffdf6; color: #26221a; font-size: 17px; font-weight: bold; padding: 12px 22px;
+  box-shadow: 4px 4px 0 #26221a;
+}
+button:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #26221a; }
+button.big { background: #b3261e; color: #fff; font-size: 21px; padding: 14px 30px; }
+button.ghost { box-shadow: none; margin-left: 10px; }
+.panel {
+  background: #fffdf6; border: 3px dashed #8a6d1f; border-radius: 14px; padding: 14px 20px;
+  max-width: 640px; margin: 18px auto 0; font-size: 16px; line-height: 1.6; text-align: left;
+}
+.hud { display: flex; justify-content: space-between; align-items: baseline; font-size: 19px; font-weight: bold; margin-bottom: 6px; }
+.timer { background: #26221a; color: #fff; padding: 6px 14px; border-radius: 999px; }
+.timer.warn { background: #b26a00; }
+.timer.danger { background: #b3261e; }
+.rhyme-with { font-size: 18px; margin: 18px 0 0; color: #6d5a2a; }
+.seed { font-size: 96px; margin: 0 0 14px; color: #b3261e; letter-spacing: .06em; line-height: 1.05; }
+#guess-form { display: flex; gap: 12px; justify-content: center; }
+#word-input {
+  font-family: inherit; font-size: 24px; font-weight: bold; text-transform: uppercase;
+  padding: 12px 16px; width: min(420px, 60vw); border: 3px solid #26221a; border-radius: 12px;
+  background: #fffdf6; color: #26221a; text-align: center;
+}
+.feedback { font-size: 20px; font-weight: bold; min-height: 28px; margin: 16px 0 8px; }
+.feedback.hit { color: #1d7a2e; }
+.feedback.miss, .feedback.repeat { color: #b3261e; }
+.feedback.info { color: #6d5a2a; }
+.sub-hud { display: flex; justify-content: center; gap: 22px; font-size: 17px; font-weight: bold; margin-bottom: 14px; }
+.streak.hot { color: #b3261e; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; min-height: 44px; }
+.chip {
+  font-size: 20px; font-weight: bold; padding: 8px 14px; border-radius: 999px;
+  border: 3px solid #26221a; background: #fffdf6;
+}
+.chip.found { background: #1d7a2e; border-color: #1d7a2e; color: #fff; }
+.chip.hint { color: #a08c5a; border-style: dashed; border-color: #a08c5a; }
+.hint-line { font-size: 14px; color: #6d5a2a; margin-top: 14px; }
+.big-text { font-size: 19px; line-height: 1.55; }
+.final-score-line { font-size: 24px; font-weight: bold; }
+.final-score-line span { font-size: 64px; color: #b3261e; }
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
