@@ -1,7 +1,10 @@
-# Rhyme Rush
+# u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01
 
-A small, complete, original browser word game for make.fun's "Build a Word Game
-People Want to Play" bounty.
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/Bradestudio/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/Bradestudio/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
+RHYME RUSH — a word game about sound, not spelling: type words that rhyme with the seed word before the clock runs out. A small, complete, original browser word game for make.fun's "Build a Word Game People Want to Play" bounty.
 
 ## The twist
 
@@ -38,5 +41,15 @@ DAISY — only the ending sound counts.
 - `main.ts` — the hand-in: copies `game/` and `screenshots/` to `/output` and
   writes `dossier.json` with the kit's `buildDossier`.
 
-Play locally: `node serve.ts`, then open http://localhost:8080. Screenshots:
+## Run it
+
+```sh
+node serve.ts
+```
+
+Then open http://localhost:8080. Screenshots:
 open `?shot=start|play|end&seed=1` (see `shots.json`).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
